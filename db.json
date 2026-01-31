@@ -1,0 +1,88 @@
+{
+  "productos": [
+    {
+      "id": "ca3f",
+      "nombre": "Manzana",
+      "categoria": "Frutas",
+      "unidad": "kg",
+      "precio": 32,
+      "stock": 60,
+      "fechaCaducidad": "2026-02-21"
+    },
+    {
+      "id": "811a",
+      "nombre": "Banana",
+      "categoria": "Frutas",
+      "unidad": "kg",
+      "precio": 19.9,
+      "stock": 70,
+      "fechaCaducidad": "2026-02-07"
+    },
+    {
+      "id": "20e2",
+      "nombre": "Chayote",
+      "categoria": "Verduras",
+      "unidad": "kg",
+      "precio": 22.5,
+      "stock": 78,
+      "fechaCaducidad": "2026-02-12"
+    },
+    {
+      "id": "03f4",
+      "nombre": "Arándanos",
+      "categoria": "Frutos Secos",
+      "unidad": "kg",
+      "precio": 76.99,
+      "stock": 50,
+      "fechaCaducidad": "2026-02-07"
+    }
+  ],
+  "entradas": [
+    {
+      "id": "3b93",
+      "productoId": "811a",
+      "cantidad": 50,
+      "fecha": "2026-01-31",
+      "proveedor": "TurboBanana",
+      "observaciones": "Llegó en buenas condiciones"
+    },
+    {
+      "id": "fb96",
+      "productoId": "20e2",
+      "cantidad": 80,
+      "fecha": "2026-01-31",
+      "proveedor": "Del Valle"
+    },
+    {
+      "id": "55a9",
+      "productoId": "03f4",
+      "cantidad": 50,
+      "fecha": "2026-02-28",
+      "proveedor": "Los Canastos"
+    },
+    {
+      "id": "e9f8",
+      "productoId": "811a",
+      "cantidad": 50,
+      "fecha": "2026-02-07",
+      "proveedor": "TurboBanana"
+    }
+  ],
+  "salidas": [
+    {
+      "id": "e1e6",
+      "productoId": "811a",
+      "cantidad": 30,
+      "fecha": "2026-01-31",
+      "motivo": "Venta",
+      "cliente": "Amichi"
+    },
+    {
+      "id": "6c37",
+      "productoId": "20e2",
+      "cantidad": 2,
+      "fecha": "2026-01-31",
+      "motivo": "Venta"
+    }
+  ]
+}
